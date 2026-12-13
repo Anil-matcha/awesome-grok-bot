@@ -11,7 +11,7 @@
 ## Contents
 
 - [Productivity](#productivity) (40)
-- [Sales](#sales) (26)
+- [Sales](#sales) (27)
 - [Marketing](#marketing) (38)
 - [Ops](#ops) (28)
 - [Success](#success) (12)
@@ -339,6 +339,12 @@
 **Integrations:** Gmail · **Creator:** [@kristaletz](https://x.com/kristaletz)
 
 > Set up a new bot for me as a recurring routine. Walk me through connecting Gmail, let it learn how I write from my sent mail, then configure it: scan my work inbox for messages since the last run that plausibly need a reply — customer and prospect threads, renewal or pricing questions, intros, direct questions to me — and skip newsletters, automated notifications, receipts, calendar RSVPs and internal noise. For each one give me a short digest in chat: sender, subject, one line on what they need, and a proposed reply in my voice. Never auto-send. If nothing needs a reply, send no message at all. Ask me how often to run and who always counts as important, do one pass so I can check the drafts, then save it.
+
+### Lead Scorer Revenue Review
+
+**Integrations:** Lead Scorer MCP · **Creator:** [NYMPHAR.AI](https://lead-scorer.com/mcp-server)
+
+> Set up a revenue review in this Grok Bot using my Lead Scorer workspace. If Lead Scorer is not connected, guide me to Connect apps → Add a custom connector → Remote HTTPS. Use `https://mcp.lead-scorer.com/mcp` and let me sign in through OAuth. Ask which product and lead list to review and what makes a lead a good fit. Read the selected list, its available scores, and the open opportunities for that product. Recommend up to three leads to review first, explain the evidence for each, and flag overdue opportunity next steps and missing data. Keep the review read-only and the results in this chat. Run it with me once, then ask if I want to schedule it.
 
 ### LinkedIn ICP Prospect Tracker
 
