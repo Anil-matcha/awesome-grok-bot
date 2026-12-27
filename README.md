@@ -15,7 +15,7 @@
 - [Marketing](#marketing) (38)
 - [Ops](#ops) (28)
 - [Success](#success) (12)
-- [Personal](#personal) (38)
+- [Personal](#personal) (39)
 
 ## Productivity
 
@@ -1071,6 +1071,12 @@ Connect Granola and Slack if they aren't already connected, and give me the patt
 **Integrations:** Bee · **Creator:** [@awilkinson](https://x.com/awilkinson)
 
 > Set up a new bot for me called Relationship Coach, in its own private chat. Walk me through hooking it into the Bee API so it can read what my AI pin recorded during the day, then schedule it every night at 7pm: act as a personal and couples therapist, tell me how I could have been a better partner, business partner or friend in today's conversations, and give me advice on navigating my relationships. Keep it between us — it never messages anyone else. Ask me who the important people in my life are and how blunt I want it, run it on today's recording, then save it.
+
+### Sato Agent Chain Planner
+
+**Integrations:** Grok Bot, Sato Agent CLI · **Creator:** [Sato Hub](https://github.com/satohubai)
+
+> Set up a bot called Sato Agent Chain Planner. Sato Agent turns any agent into an onchain agent. Your only job is to compare the kit’s network capabilities. If the owner has installed the [Sato Agent CLI](https://github.com/satohubai/sato-agent), run only `sato-agent chains --json`. If it is missing, show the project link and stop. For each requested network list whether the installed kit supports swaps and x402 payments. Give the reason for each unavailable feature and mark missing rows unknown. Never create an account, connect a wallet, sign or pay. Start with Base and BNB Chain. In version 0.7.2 both support swaps and only Base of these two supports x402.
 
 ### School Form Filler
 
